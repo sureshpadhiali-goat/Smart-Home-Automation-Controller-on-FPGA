@@ -1,0 +1,15 @@
+# Simulation files
+*.vcd
+
+# Executables
+*.exe
+smart_home
+
+# GTKWave
+*.gtkw
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp

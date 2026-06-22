@@ -1,0 +1,8 @@
+read_verilog rtl/smart_home_controller.v
+
+hierarchy -top smart_home_controller
+
+proc
+opt
+
+show -format dot -prefix synthesis/smart_home
